@@ -15,6 +15,6 @@ env/
 .DS_Store
 Thumbs.db
 
-# Large data / raw files (bỏ comment nếu muốn đẩy data lên)
+# Large data / raw files
 data/raw/*
 !data/raw/.gitkeep
